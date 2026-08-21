@@ -167,6 +167,17 @@ p {
     text-align: left;
 }
 
+/* First Driver: values on the left, labels on the right */
+#calculator .slider-container .etichetta2 {
+    padding-left: 0;
+    padding-right: 10px;
+    text-align: right;
+}
+
+#calculator .slider-container .etichetta {
+    text-align: right;
+}
+
 .interval-container {
     display: flex;
     align-items: center;
