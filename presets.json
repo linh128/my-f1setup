@@ -96,7 +96,7 @@
       "E": 16
     },
     {
-      "name": "12 - British GP",
+      "name": "12 - British Grand Prix",
       "A": 12,
       "B": 5,
       "C": 0,
@@ -104,7 +104,7 @@
       "E": 7
     },
     {
-      "name": "13 - Hungarian GP",
+      "name": "13 - Hungarian Grand Prix",
       "A": 19,
       "B": 12,
       "C": 7,
@@ -112,7 +112,7 @@
       "E": 15
     },
     {
-      "name": "14 - Belgian GP",
+      "name": "14 - Belgian Grand Prix",
       "A": 6,
       "B": 1,
       "C": 5,
@@ -120,7 +120,7 @@
       "E": 12
     },
     {
-      "name": "15 - Dutch GP",
+      "name": "15 - Dutch Grand Prix",
       "A": 19,
       "B": 9,
       "C": 3,
@@ -128,7 +128,7 @@
       "E": 18
     },
     {
-      "name": "16 - Italy, Monza",
+      "name": "16 - Italian Grand Prix",
       "A": 2,
       "B": 0,
       "C": 8,
@@ -136,7 +136,7 @@
       "E": 18
     },
     {
-      "name": "17 - Azerbaijan, Baku",
+      "name": "17 - Azerbaijan Grand Prix",
       "A": 3,
       "B": 3,
       "C": 6,
@@ -144,7 +144,7 @@
       "E": 17
     },
     {
-      "name": "18 - Singapore, Marina Bay",
+      "name": "18 - Singapore Grand Prix",
       "A": 16,
       "B": 13,
       "C": 1,
